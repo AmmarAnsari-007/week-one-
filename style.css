@@ -1,0 +1,153 @@
+
+/* Basic Page Styling */
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #243B67, #9B6DCE);
+    transition: 0.3s;
+}
+
+/* Theme Buttons */
+
+.theme-buttons {
+    margin-bottom: 25px;
+}
+
+.theme-buttons button {
+    padding: 10px 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    background-color: white;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Profile Card */
+
+.card {
+    width: 320px;
+    padding: 30px;
+    text-align: center;
+    border-radius: 20px;
+    background-color: #2d3441;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Profile Images */
+
+.profile-image img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.light-image {
+    display: none;
+}
+
+.dark-image {
+    display: inline-block;
+}
+
+/* Text Styling */
+
+.card h1 {
+    margin-bottom: 10px;
+}
+
+.bio {
+    color: #b8bec9;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.bio a {
+    color: #f5a7c5;
+    text-decoration: none;
+}
+
+/* Contact Button */
+
+.contact-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    border-radius: 25px;
+    background-color: #de7d9c;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Social Icons */
+
+.social-icons {
+    margin-top: 25px;
+}
+
+.social-icons img {
+    width: 28px;
+    height: 28px;
+    margin: 0 8px;
+    object-fit: contain;
+}
+
+/* Light Mode */
+
+body.light-mode {
+    background: linear-gradient(135deg, #fce4ec, #ffd180);
+}
+
+body.light-mode .card {
+    background-color: #ffffff;
+    color: #2d3441;
+}
+
+body.light-mode .bio {
+    color: #666666;
+}
+
+body.light-mode .bio a {
+    color: #d65b87;
+}
+
+body.light-mode .dark-image {
+    display: none;
+}
+
+body.light-mode .light-image {
+    display: inline-block;
+}
+
+/* Responsive Design */
+
+@media (max-width: 480px) {
+    .card {
+        width: 75%;
+        padding: 25px;
+    }
+}
+
+.contact-button:hover{
+    background-color: #9B6DCE;
+    color: white;
+}
+.contact-button:popover-open{
+    animation-duration: 200ms;
+}
+
